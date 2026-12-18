@@ -1,38 +1,17 @@
-# Сокращатель ссылок (Go)
+# Сокращатель ссылок
 
-[![hexlet-check](https://github.com/kmisha/go-from-scratch-project-278/actions/workflows/hexlet-check.yml/badge.svg)](https://github.com/kmisha/go-from-scratch-project-278/actions)
+[![CI](https://github.com/kmisha/go-from-scratch-project-278/actions/workflows/ci.yml/badge.svg)](https://github.com/kmisha/go-from-scratch-project-278/actions/workflows/ci.yml)
 
-Спроектируйте приложение для удобных ссылок
+Учебный проект Hexlet. Сервис сокращает URL, хранит их в PostgreSQL и перенаправляет по коротким ссылкам.
 
-Учебный проект Хекслета: https://ru.hexlet.io/programs/go-from-scratch
+## Запуск
 
+Выполните `go run .` из корня проекта. Сервер слушает порт 8080. Маршрут `GET /ping` отвечает `pong`.
 
-## Стек
+[Шаг «Запуск проекта»](https://ru.hexlet.io/projects/278/members/55385?step=2)
 
-- Go
+## Проверки
 
-## Установка
+Локально выполните `go test ./...`, `golangci-lint run` и `go build ./...`. Те же проверки выполняет GitHub Actions.
 
-<!-- Опишите установку: клонирование, зависимости, переменные окружения -->
-
-```bash
-git clone https://github.com/kmisha/go-from-scratch-project-278.git
-cd go-from-scratch-project-278
-```
-
-## Использование
-
-<!-- Добавьте примеры запуска и запись asciinema — именно это смотрит работодатель -->
-
----
-
-<details>
-<summary>Автоматические тесты Хекслета</summary>
-
-Тесты запускаются на каждый коммит. За запуск отвечает файл `.github/workflows/hexlet-check.yml` — не удаляйте и не переименовывайте ни его, ни репозиторий.
-
-</details>
-
-## О Хекслете
-
-[Хекслет](https://ru.hexlet.io/) — школа программирования: авторские программы обучения с практикой, поддержкой наставников и реальными проектами, которые остаются в резюме. Этот репозиторий — один из таких проектов.
+[Шаг «Непрерывная интеграция»](https://ru.hexlet.io/projects/278/members/55385?step=3)
