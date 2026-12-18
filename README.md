@@ -15,3 +15,13 @@
 Локально выполните `go test ./...`, `golangci-lint run` и `go build ./...`. Те же проверки выполняет GitHub Actions.
 
 [Шаг «Непрерывная интеграция»](https://ru.hexlet.io/projects/278/members/55385?step=3)
+
+## Деплой
+
+На Render используется Dockerfile из корня репозитория. Сервис по умолчанию слушает порт 8080. Задайте переменные окружения сервиса:
+
+- `PORT` — порт HTTP-сервера
+- `DATABASE_URL` — адрес PostgreSQL для миграций
+- `SENTRY_DSN` — DSN проекта мониторинга
+
+[Шаг «Деплой и мониторинг ошибок»](https://ru.hexlet.io/projects/278/members/55385?step=4)
